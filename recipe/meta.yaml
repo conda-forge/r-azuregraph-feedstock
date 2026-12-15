@@ -3,7 +3,7 @@
 
 package:
   name: r-azuregraph
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dd879fce931e82053c71bbfaa5e030b2a2bd5ad68df9115fa0f7932a0ca82123
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
